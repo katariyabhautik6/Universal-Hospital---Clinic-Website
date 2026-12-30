@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Modern hospital and clinic in Pune, Maharashtra offering online appointment requests, verified specialist doctors, transparent service disclosures, and 24/7 emergency care."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Meridian Care Hospital" />
+    <meta
+      property="og:description"
+      content="Online appointment requests, specialist doctor details, service disclosures, and 24/7 emergency contact."
+    />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://example-hospital.in/" />
+    <link rel="canonical" href="https://example-hospital.in/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Meridian Care Hospital</title>
+    <script>
+      // Prevent flash of incorrect theme prior to React hydration.
+      (function () {
+        try {
+          var key = 'hospital.theme.preference';
+          var raw = window.localStorage.getItem(key);
+          var pref = raw ? JSON.parse(raw) : 'system';
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = pref === 'dark' || (pref === 'system' && prefersDark) ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.classList.toggle('dark', resolved === 'dark');
+          root.style.colorScheme = resolved;
+        } catch (e) {
+          // Ignore storage access errors.
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
